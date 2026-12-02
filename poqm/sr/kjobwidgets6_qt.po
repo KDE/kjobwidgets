@@ -3,13 +3,14 @@
 # Toplica Tanaskovic <toptan@kde.org.yu>, 2003, 2004, 2005.
 # Chusslove Illich <caslav.ilic@gmx.net>, 2003, 2004, 2005, 2006, 2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015.
 # Dalibor Djuric <daliborddjuric@gmail.com>, 2009, 2010, 2011.
+# Nemanja Hiršl <nemhirsl@gmail.com>, 2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2015-01-17 13:25+0100\n"
-"Last-Translator: Chusslove Illich <caslav.ilic@gmx.net>\n"
+"PO-Revision-Date: 2026-12-01 11:28+0100\n"
+"Last-Translator: Nemanja Hiršl <nemhirsl@gmail.com>\n"
 "Language-Team: Serbian <kde-i18n-sr@kde.org>\n"
 "Language: sr\n"
 "MIME-Version: 1.0\n"
@@ -26,7 +27,7 @@ msgstr ""
 #: kinhibitionjobtracker.cpp:80
 msgctxt "KInhibitionJobTracker|"
 msgid "Job in progress"
-msgstr ""
+msgstr "Посао у току"
 
 #: kjobtrackerformatters.cpp:27
 #, qt-format
@@ -87,13 +88,13 @@ msgstr "%1 и %2"
 #, qt-format
 msgctxt "KNotificationJobUiDelegate|"
 msgid "%1 (Failed)"
-msgstr ""
+msgstr "%1 (пропало)"
 
 #: knotificationjobuidelegate.cpp:63
 #, qt-format
 msgctxt "KNotificationJobUiDelegate|"
 msgid "An unknown error occurred while executing a job: %1"
-msgstr ""
+msgstr "Дошло је до непознате грешке при извршавању посла: %1"
 
 #: kstatusbarjobtracker.cpp:161
 msgctxt "KStatusBarJobTracker|"
@@ -145,16 +146,13 @@ msgstr[1] "%1 / %n фајла"
 msgstr[2] "%1 / %n фајлова"
 
 #: kwidgetjobtracker.cpp:410
-#, fuzzy, qt-format
-#| msgctxt "KWidgetJobTracker|"
-#| msgid "%1 / %n file(s)"
-#| msgid_plural "%1 / %n file(s)"
+#, qt-format
 msgctxt "KWidgetJobTracker|"
 msgid "%1 / %n item(s)"
 msgid_plural "%1 / %n item(s)"
-msgstr[0] "%1 / %n фајла"
-msgstr[1] "%1 / %n фајла"
-msgstr[2] "%1 / %n фајлова"
+msgstr[0] "%1 / %n ставке"
+msgstr[1] "%1 / %n ставке"
+msgstr[2] "%1 / %n ставки"
 
 #: kwidgetjobtracker.cpp:426
 #, qt-format
@@ -234,14 +232,11 @@ msgid "Destination:"
 msgstr "Одредиште:"
 
 #: kwidgetjobtracker.cpp:536
-#, fuzzy
-#| msgctxt "KWidgetJobTracker|"
-#| msgid "%1%"
 msgctxt ""
 "KWidgetJobTracker|Progress bar percent value, %p is the value, % is the "
 "percent sign. Make sure to include %p in your translation."
 msgid "%p%"
-msgstr "%1%"
+msgstr "%p%"
 
 #: kwidgetjobtracker.cpp:549 kwidgetjobtracker.cpp:749
 msgctxt "KWidgetJobTracker|"
@@ -278,9 +273,9 @@ msgstr "Дијалог напретка"
 msgctxt "KWidgetJobTracker|"
 msgid "%n item(s)"
 msgid_plural "%n item(s)"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%n ставка"
+msgstr[1] "%n ставке"
+msgstr[2] "%n ставки"
 
 #: kwidgetjobtracker.cpp:635
 #, qt-format
