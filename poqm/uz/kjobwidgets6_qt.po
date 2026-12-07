@@ -7,8 +7,8 @@ msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2008-05-30 17:29+0200\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
+"PO-Revision-Date: 2026-12-06 17:45+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
 "Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
@@ -21,290 +21,265 @@ msgstr ""
 #: kinhibitionjobtracker.cpp:80
 msgctxt "KInhibitionJobTracker|"
 msgid "Job in progress"
-msgstr ""
+msgstr "Vazifa bajarilmoqda"
 
 #: kjobtrackerformatters.cpp:27
-#, fuzzy, qt-format
-#| msgid "Today"
+#, qt-format
 msgctxt "KJobTrackerFormatters|@item:intext"
 msgid "%n day(s)"
 msgid_plural "%n day(s)"
-msgstr[0] "Bugun"
+msgstr[0] "%n kun"
+msgstr[1] "%n kun"
 
 #: kjobtrackerformatters.cpp:34
 #, qt-format
 msgctxt "KJobTrackerFormatters|@item:intext"
 msgid "%n hour(s)"
 msgid_plural "%n hour(s)"
-msgstr[0] ""
+msgstr[0] "%n soat"
+msgstr[1] "%n soat"
 
 #: kjobtrackerformatters.cpp:41
-#, fuzzy, qt-format
-#| msgid "%1 minutes"
+#, qt-format
 msgctxt "KJobTrackerFormatters|@item:intext"
 msgid "%n minute(s)"
 msgid_plural "%n minute(s)"
-msgstr[0] "%1 daqiqa"
+msgstr[0] "%n daqiqa"
+msgstr[1] "%n daqiqa"
 
 #: kjobtrackerformatters.cpp:48
-#, fuzzy, qt-format
-#| msgid "%1 seconds"
+#, qt-format
 msgctxt "KJobTrackerFormatters|@item:intext"
 msgid "%n second(s)"
 msgid_plural "%n second(s)"
-msgstr[0] "%1 soniya"
+msgstr[0] "%n soniya"
+msgstr[1] "%n soniya"
 
 #: kjobtrackerformatters.cpp:69
-#, fuzzy, qt-format
-#| msgctxt "concatenation of dates and time"
-#| msgid "%1 %2"
+#, qt-format
 msgctxt "KJobTrackerFormatters|@item:intext days and hours."
 msgid "%1 and %2"
-msgstr "%1 %2"
+msgstr "%1 va %2"
 
 #: kjobtrackerformatters.cpp:73
-#, fuzzy, qt-format
-#| msgctxt "concatenation of dates and time"
-#| msgid "%1 %2"
+#, qt-format
 msgctxt "KJobTrackerFormatters|@item:intext hours and minutes."
 msgid "%1 and %2"
-msgstr "%1 %2"
+msgstr "%1 va %2"
 
 #: kjobtrackerformatters.cpp:78
-#, fuzzy, qt-format
-#| msgctxt "concatenation of dates and time"
-#| msgid "%1 %2"
+#, qt-format
 msgctxt "KJobTrackerFormatters|@item:intext minutes and seconds."
 msgid "%1 and %2"
-msgstr "%1 %2"
+msgstr "%1 va %2"
 
 #. Job name, e.g. Copying has failed
 #: knotificationjobuidelegate.cpp:29
-#, fuzzy, qt-format
-#| msgid "%1 (Link)"
+#, qt-format
 msgctxt "KNotificationJobUiDelegate|"
 msgid "%1 (Failed)"
-msgstr "%1 (Bogʻ)"
+msgstr "%1 (Muvaffaqiyatsiz)"
 
 #: knotificationjobuidelegate.cpp:63
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "KNotificationJobUiDelegate|"
 msgid "An unknown error occurred while executing a job: %1"
-msgstr "Quyidagini yuklashda xato roʻy berdi<br><br><B>%1</B>"
+msgstr "Vazifani bajarişda nomaʼlum xatolik yuz berdi: %1"
 
 #: kstatusbarjobtracker.cpp:161
-#, fuzzy
-#| msgid "Stop"
 msgctxt "KStatusBarJobTracker|"
 msgid "Stop"
-msgstr "Toʻxtatish"
+msgstr "Töxtatiş"
 
 #: kstatusbarjobtracker.cpp:240
-#, fuzzy
-#| msgid "Stalled"
 msgctxt "KStatusBarJobTracker|"
 msgid " Stalled "
-msgstr "Toʻxtab qoldi"
+msgstr " Töxtab qoldi "
 
 #: kstatusbarjobtracker.cpp:242
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "KStatusBarJobTracker|"
 msgid " %1/s "
-msgstr "(%1/s)"
+msgstr " %1/s "
 
 #: kwidgetjobtracker.cpp:284 kwidgetjobtracker.cpp:292
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "KWidgetJobTracker|%1 is the label, we add a ':' to it"
 msgid "%1:"
-msgstr "%1%"
+msgstr "%1:"
 
 #: kwidgetjobtracker.cpp:356
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "KWidgetJobTracker|"
 msgid "%1 of %2 complete"
 msgid_plural "%1 of %2 complete"
-msgstr[0] "%1 ( %2 )"
+msgstr[0] "%2 dan %1 bajarildi"
+msgstr[1] "%2 dan %1 bajarildi"
 
 #: kwidgetjobtracker.cpp:375 kwidgetjobtracker.cpp:393
 #, qt-format
 msgctxt "KWidgetJobTracker|"
 msgid "%1 / %n folder(s)"
 msgid_plural "%1 / %n folder(s)"
-msgstr[0] ""
+msgstr[0] "%1 / %n ta jild"
+msgstr[1] "%1 / %n ta jild"
 
 #: kwidgetjobtracker.cpp:379 kwidgetjobtracker.cpp:398
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "KWidgetJobTracker|"
 msgid "%1 / %n file(s)"
 msgid_plural "%1 / %n file(s)"
-msgstr[0] "Yangi fayl."
+msgstr[0] "%1 / %n ta fayl"
+msgstr[1] "%1 / %n ta fayl"
 
 #: kwidgetjobtracker.cpp:410
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "KWidgetJobTracker|"
 msgid "%1 / %n item(s)"
 msgid_plural "%1 / %n item(s)"
-msgstr[0] "Yangi fayl."
+msgstr[0] "%1 / %n ta band"
+msgstr[1] "%1 / %n ta band"
 
 #: kwidgetjobtracker.cpp:426
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "KWidgetJobTracker|"
 msgid "%1% of %2"
-msgstr "%1 ( %2 )"
+msgstr "%2 dan %1%"
 
 #: kwidgetjobtracker.cpp:430
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "KWidgetJobTracker|"
 msgid "%1% of %n file(s)"
 msgid_plural "%1% of %n file(s)"
-msgstr[0] "Yangi fayl."
+msgstr[0] "%n ta fayldan %1%"
+msgstr[1] "%n ta fayldan %1%"
 
 #: kwidgetjobtracker.cpp:432
-#, fuzzy, qt-format
-#| msgid "%1%"
+#, qt-format
 msgctxt "KWidgetJobTracker|"
 msgid "%1%"
 msgstr "%1%"
 
 #: kwidgetjobtracker.cpp:446
-#, fuzzy
-#| msgid "Stalled"
 msgctxt "KWidgetJobTracker|"
 msgid "Stalled"
-msgstr "Toʻxtab qoldi"
+msgstr "Töxtab qoldi"
 
 #: kwidgetjobtracker.cpp:453
 #, qt-format
 msgctxt "KWidgetJobTracker|"
 msgid "%1/s (%2 remaining)"
 msgid_plural "%1/s (%2 remaining)"
-msgstr[0] ""
+msgstr[0] "%1/s (%2 qoldi)"
+msgstr[1] "%1/s (%2 qoldi)"
 
 #: kwidgetjobtracker.cpp:456
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "KWidgetJobTracker|speed in bytes per second"
 msgid "%1/s"
-msgstr "(%1/s)"
+msgstr "%1/s"
 
 #: kwidgetjobtracker.cpp:464
-#, fuzzy
-#| msgid "&Close"
 msgctxt "KWidgetJobTracker|"
 msgid "&Close"
-msgstr "Yo&pish"
+msgstr "&Yopiş"
 
 #: kwidgetjobtracker.cpp:466
-#, fuzzy
-#| msgid "Close the current window or document"
 msgctxt "KWidgetJobTracker|"
 msgid "Close the current window or document"
-msgstr "Joriy oynani yoki hujjatni yopish"
+msgstr "Joriy oyna yoki hujjatni yopiş"
 
 #: kwidgetjobtracker.cpp:480
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "KWidgetJobTracker|"
 msgid "%1/s (done)"
-msgstr "%1 (Bogʻ)"
+msgstr "%1/s (bajarildi)"
 
 #: kwidgetjobtracker.cpp:486
-#, fuzzy
 msgctxt "KWidgetJobTracker|"
 msgid "&Resume"
-msgstr "Tiklash"
+msgstr "&Davom ettiriş"
 
 #: kwidgetjobtracker.cpp:492 kwidgetjobtracker.cpp:565
-#, fuzzy
-#| msgid "Pause"
 msgctxt "KWidgetJobTracker|"
 msgid "&Pause"
-msgstr "Vaqtincha toʻxtatish"
+msgstr "&Pauza"
 
 #: kwidgetjobtracker.cpp:516
-#, fuzzy
-#| msgid "Source:"
 msgctxt "KWidgetJobTracker|The source url of a job"
 msgid "Source:"
 msgstr "Manba:"
 
 #: kwidgetjobtracker.cpp:524
-#, fuzzy
-#| msgid "Destination:"
 msgctxt "KWidgetJobTracker|The destination url of a job"
 msgid "Destination:"
 msgstr "Manzil:"
 
 #: kwidgetjobtracker.cpp:536
-#, fuzzy
-#| msgid "%1%"
 msgctxt ""
 "KWidgetJobTracker|Progress bar percent value, %p is the value, % is the "
 "percent sign. Make sure to include %p in your translation."
 msgid "%p%"
-msgstr "%1%"
+msgstr "%p%"
 
 #: kwidgetjobtracker.cpp:549 kwidgetjobtracker.cpp:749
 msgctxt "KWidgetJobTracker|"
 msgid "Click this to expand the dialog, to show details"
-msgstr ""
+msgstr "Tafsilotlarni körsatiş uçun oynani yoyişga bosing"
 
 #: kwidgetjobtracker.cpp:585
 msgctxt "KWidgetJobTracker|"
 msgid "&Keep this window open after transfer is complete"
-msgstr ""
+msgstr "Uzatiş tugagandan söng uşbu oynani &oçiq qoldiriş"
 
 #: kwidgetjobtracker.cpp:594
-#, fuzzy
-#| msgid "Open &File"
 msgctxt "KWidgetJobTracker|"
 msgid "Open &File"
-msgstr "Faylni &ochish"
+msgstr "&Faylni oçiş"
 
 #: kwidgetjobtracker.cpp:600
-#, fuzzy
-#| msgid "Open &Destination"
 msgctxt "KWidgetJobTracker|"
 msgid "Open &Destination"
-msgstr "M&anzilni ochish"
+msgstr "&Manzilni oçiş"
 
 #: kwidgetjobtracker.cpp:608
-#, fuzzy
-#| msgid "&Cancel"
 msgctxt "KWidgetJobTracker|"
 msgid "&Cancel"
-msgstr "&Bekor qilish"
+msgstr "&Bekor qiliş"
 
 #: kwidgetjobtracker.cpp:616
 msgctxt "KWidgetJobTracker|"
 msgid "Progress Dialog"
-msgstr ""
+msgstr "Jarayon oynasi"
 
 #: kwidgetjobtracker.cpp:629
-#, fuzzy, qt-format
-#| msgid "Delete item(s)"
+#, qt-format
 msgctxt "KWidgetJobTracker|"
 msgid "%n item(s)"
 msgid_plural "%n item(s)"
-msgstr[0] "Band(lar)ni oʻchirish"
+msgstr[0] "%n ta band"
+msgstr[1] "%n ta band"
 
 #: kwidgetjobtracker.cpp:635
-#, fuzzy, qt-format
-#| msgid "Files"
+#, qt-format
 msgctxt "KWidgetJobTracker|"
 msgid "%n folder(s)"
 msgid_plural "%n folder(s)"
-msgstr[0] "Fayllar"
+msgstr[0] "%n ta jild"
+msgstr[1] "%n ta jild"
 
 #: kwidgetjobtracker.cpp:639
-#, fuzzy, qt-format
+#, qt-format
 msgctxt "KWidgetJobTracker|"
 msgid "%n file(s)"
 msgid_plural "%n file(s)"
-msgstr[0] "Yangi fayl."
+msgstr[0] "%n ta fayl"
+msgstr[1] "%n ta fayl"
 
 #: kwidgetjobtracker.cpp:742
 msgctxt "KWidgetJobTracker|"
 msgid "Click this to collapse the dialog, to hide details"
-msgstr ""
+msgstr "Tafsilotlarni yaşiriş uçun oynani yigişga bosing"
 
 #, fuzzy
 #~ msgctxt "KJobTrackerFormatters|"
