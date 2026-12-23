@@ -9,13 +9,14 @@
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # Einars Sprugis <einars8@gmail.com>, 2009.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kdelibs4\n"
 "Report-Msgid-Bugs-To: http://bugs.kde.org\n"
 "POT-Creation-Date: 2014-03-23 01:50+0000\n"
-"PO-Revision-Date: 2025-08-21 10:35+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-20 12:40+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -97,7 +98,7 @@ msgstr "%1 (kļūda)"
 #, qt-format
 msgctxt "KNotificationJobUiDelegate|"
 msgid "An unknown error occurred while executing a job: %1"
-msgstr ""
+msgstr "Izpildot darbu, radās nezināma kļūda: %1"
 
 #: kstatusbarjobtracker.cpp:161
 msgctxt "KStatusBarJobTracker|"
@@ -126,9 +127,9 @@ msgstr "%1:"
 msgctxt "KWidgetJobTracker|"
 msgid "%1 of %2 complete"
 msgid_plural "%1 of %2 complete"
-msgstr[0] "pabeigts %1 no %2 "
-msgstr[1] "pabeigti %1 no %2 "
-msgstr[2] "pabeigti %1 no %2 "
+msgstr[0] "pabeigts %1 no %2"
+msgstr[1] "pabeigti %1 no %2"
+msgstr[2] "pabeigti %1 no %2"
 
 #: kwidgetjobtracker.cpp:375 kwidgetjobtracker.cpp:393
 #, qt-format
@@ -170,7 +171,7 @@ msgid "%1% of %n file(s)"
 msgid_plural "%1% of %n file(s)"
 msgstr[0] "%1% no %n datnes"
 msgstr[1] "%1% no %n datnēm"
-msgstr[2] "%1% no %n datņu"
+msgstr[2] "%1% no %n datnēm"
 
 #: kwidgetjobtracker.cpp:432
 #, qt-format
@@ -222,7 +223,7 @@ msgstr "&Atsākt"
 #: kwidgetjobtracker.cpp:492 kwidgetjobtracker.cpp:565
 msgctxt "KWidgetJobTracker|"
 msgid "&Pause"
-msgstr "&Pauze"
+msgstr "&Pauzēt"
 
 #: kwidgetjobtracker.cpp:516
 msgctxt "KWidgetJobTracker|The source url of a job"
@@ -244,7 +245,7 @@ msgstr "%p%"
 #: kwidgetjobtracker.cpp:549 kwidgetjobtracker.cpp:749
 msgctxt "KWidgetJobTracker|"
 msgid "Click this to expand the dialog, to show details"
-msgstr "Spiediet, lai paplašinātu logu un parādītu informāciju"
+msgstr "Spiediet, lai izvērstu dialoglodziņu un parādītu sīkāku informāciju"
 
 #: kwidgetjobtracker.cpp:585
 msgctxt "KWidgetJobTracker|"
@@ -269,16 +270,16 @@ msgstr "&Atcelt"
 #: kwidgetjobtracker.cpp:616
 msgctxt "KWidgetJobTracker|"
 msgid "Progress Dialog"
-msgstr "Progresa logs"
+msgstr "Progresa dialoglodziņš"
 
 #: kwidgetjobtracker.cpp:629
 #, qt-format
 msgctxt "KWidgetJobTracker|"
 msgid "%n item(s)"
 msgid_plural "%n item(s)"
-msgstr[0] "%n vienība"
-msgstr[1] "%n vienības"
-msgstr[2] "%n vienību"
+msgstr[0] "%n vienums"
+msgstr[1] "%n vienumi"
+msgstr[2] "%n vienumu"
 
 #: kwidgetjobtracker.cpp:635
 #, qt-format
@@ -301,7 +302,7 @@ msgstr[2] "%n datņu"
 #: kwidgetjobtracker.cpp:742
 msgctxt "KWidgetJobTracker|"
 msgid "Click this to collapse the dialog, to hide details"
-msgstr "Spiediet, lai sakļautu logu un noslēptu informāciju"
+msgstr "Spiediet, lai sakļautu dialoglodziņu un paslēptu sīkāku informāciju"
 
 #, fuzzy
 #~| msgctxt "size in bytes"
