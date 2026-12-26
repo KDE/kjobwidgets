@@ -9,7 +9,7 @@
 #ifndef KSTATUSBARJOBTRACKER_H
 #define KSTATUSBARJOBTRACKER_H
 
-#include <kabstractwidgetjobtracker.h>
+#include "kabstractwidgetjobtracker.h"
 
 class KStatusBarJobTrackerPrivate;
 

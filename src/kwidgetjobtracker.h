@@ -10,7 +10,7 @@
 #ifndef KWIDGETJOBTRACKER_H
 #define KWIDGETJOBTRACKER_H
 
-#include <kabstractwidgetjobtracker.h>
+#include "kabstractwidgetjobtracker.h"
 #include <kjobwidgets_export.h>
 
 class KWidgetJobTrackerPrivate;
